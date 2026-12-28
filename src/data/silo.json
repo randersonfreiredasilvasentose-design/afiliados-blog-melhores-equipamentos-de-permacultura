@@ -1,0 +1,48 @@
+{
+  "categories": [
+    {
+      "name": "Ferramentas Manuais de Permacultura",
+      "slug": "ferramentas-manuais-permacultura",
+      "description": "Descubra as melhores ferramentas manuais para o manejo sustentável do solo, plantio e colheita em sistemas permaculturais.",
+      "subcategories": [
+        {
+          "name": "Manejo e Preparação do Solo",
+          "slug": "manejo-preparacao-solo",
+          "description": "Equipamentos essenciais para revolvimento mínimo, aeração e estruturação regenerativa da terra.",
+          "articles": [
+            {
+              "title": "Guia Completo sobre Melhores Equipamentos de Permacultura: Como Escolher o Melhor para Você",
+              "slug": "guia-completo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sistemas de Irrigação e Água",
+      "slug": "sistemas-irrigacao-agua",
+      "description": "Tecnologias apropriadas para captação, armazenamento e distribuição eficiente de água na permacultura.",
+      "subcategories": [
+        {
+          "name": "Captação e Armazenamento",
+          "slug": "captacao-armazenamento-agua",
+          "description": "Equipamentos para aproveitamento de água da chuva e gestão de recursos hídricos.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Energia e Automação Sustentável",
+      "slug": "energia-automacao-sustentavel",
+      "description": "Soluções em energia renovável e tecnologias de baixo impacto para propriedades autossuficientes.",
+      "subcategories": [
+        {
+          "name": "Energias Renováveis",
+          "slug": "energias-renovaveis",
+          "description": "Sistemas solares, eólicos e microgeração aplicados ao micro-nicho.",
+          "articles": []
+        }
+      ]
+    }
+  ]
+}
